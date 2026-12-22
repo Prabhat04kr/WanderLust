@@ -36,7 +36,7 @@ Installation and Setup
 
 4. Create a ".env" file and configure your environment variables:
    
-   MONGO_URL=your_mongodb_connection_string
+   MONGO_URL=mongodb://127.0.0.1:27017/wanderlust
 
 5. Start the application:
    
