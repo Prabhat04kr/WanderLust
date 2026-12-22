@@ -28,7 +28,7 @@ Installation and Setup
 
 2. Navigate to the project directory:
    
-   cd airbnb-clone
+   cd WanderLust
 
 3. Install dependencies:
    
